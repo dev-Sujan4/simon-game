@@ -12,9 +12,9 @@ document.addEventListener("keypress", function () {
   if (started == false) {
     console.log("game start");
     started = true;
+    levelUp();
   }
 
-  levelUp();
 });
 
 function btnFlash(bt) {
