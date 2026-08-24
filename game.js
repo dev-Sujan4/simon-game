@@ -51,7 +51,7 @@ if (userSeq[idx]===gameSeq[idx]){
      setTimeout(levelUp,1000);
   }
 }else{
-  h2.innerHTML= `Game over! your score was ${level} .please try again to start` 
+  h2.innerHTML= `Game over! your score was ${level} .please click any button to start again` 
   reset()
 }
 }
